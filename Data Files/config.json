@@ -1,0 +1,6 @@
+{
+  "bootstrap": "localhost:9092",
+  "topic": "user-events",
+  "groupId": "katalon-group",
+  "api_base": "https://jsonplaceholder.typicode.com"
+}

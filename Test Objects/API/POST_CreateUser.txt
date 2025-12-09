@@ -1,0 +1,9 @@
+POST https://jsonplaceholder.typicode.com/users
+Headers:
+  Content-Type: application/json
+Body:
+{
+  "name": "John Doe",
+  "email": "john@example.com"
+}
+Notes: Replace with actual Katalon TestObject or import into Katalon Studio.

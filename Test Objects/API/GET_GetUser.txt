@@ -1,0 +1,2 @@
+GET https://jsonplaceholder.typicode.com/users/${userId}
+Notes: Replace with actual Katalon TestObject or import into Katalon Studio.
